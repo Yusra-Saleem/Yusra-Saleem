@@ -89,5 +89,4 @@
 
 - **Portfolio:** [yusrasaleem.dev](https://yusrasaleem.dev)
 - **LinkedIn:** [linkedin.com/in/yusra-saleem-dev](https://www.linkedin.com/in/yusra-saleem-dev)
-- **X (Twitter):** [x.com/yusrasaleem_dev](https://x.com/yusrasaleem_dev)
 - **Direct Email:** [yusrasaleem679@gmail.com](mailto:yusrasaleem679@gmail.com)
